@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated at runtime by the simulation (keys, certificates, DIDs, ledger)
+*.pem
+*.csr
+*.enc
+dids/
+ca/
+student_wallets/
+issuer/
+verifier/
+blockchain.json
