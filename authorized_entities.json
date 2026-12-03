@@ -1,0 +1,16 @@
+{
+  "authorized_entities": [
+    {
+      "CN": "Verifier Universita di Salerno",
+      "O": "Universita degli Studi di Salerno",
+      "C": "IT",
+      "type": "Verifier"
+    },
+    {
+      "CN": "Issuer Universita di Rennes",
+      "O": "Universita degli Studi di Rennes",
+      "C": "FR",
+      "type": "Issuer"
+    }
+  ]
+}
